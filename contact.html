@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Aero-NITK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="contactstyle.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a class="nav-brand" href="https://aeronitk.in/">
+                <img class="nav-logo" src="images/logo.png" alt="Aero-NITK Logo" />
+                <span class="nav-title">AERO-NITK</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="https://aeronitk.in/">Home</a></li>
+                <li><a href="https://aeronitk.in/about">About</a></li>
+                <li><a href="https://aeronitk.in/gallary">Gallery</a></li>
+                <li><a href="https://aeronitk.in/alumni">Alumni</a></li>
+                <li><a href="https://aeronitk.in/recruitment">Recruitment</a></li>
+                <li><a href="https://aeronitk.in/team">Team</a></li>
+                <li><a href="https://aeronitk.in/sponsors">Sponsor</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-search">
+                <span class="material-symbols-outlined nav-search-icon">search</span>
+                <input id="nav-search" type="text" placeholder="Search..." />
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <div class="hero-banner"></div>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="contact-wrap">
+
+            <!-- Left Info Panel -->
+            <div class="panel-left">
+                <h1 class="panel-heading">Get in Touch</h1>
+                <p class="panel-sub">
+                    Have questions about our aircraft, competitions, or recruitment?
+                    Our team is here to help — reach out and we'll get back to you.
+                </p>
+
+                <ul class="info-list">
+                    <li class="info-item">
+                        <div class="info-icon">
+                            <span class="material-symbols-outlined">call</span>
+                        </div>
+                        <div class="info-text">
+                            <span class="info-label">Phone</span>
+                            <span class="info-value">+91 63637 60236</span>
+                            <span class="info-note">Mon–Fri from 9am to 6pm</span>
+                        </div>
+                    </li>
+                    <li class="info-item">
+                        <div class="info-icon">
+                            <span class="material-symbols-outlined">mail</span>
+                        </div>
+                        <div class="info-text">
+                            <span class="info-label">Email</span>
+                            <span class="info-value" href="mailto:bhimudaddimanii@gmail.com">bhimudaddimanii@gmail.com</span>
+                            <span class="info-note">We respond within 24 hours</span>
+                        </div>
+                    </li>
+                    
+                    <li class="info-item">
+                        <div class="info-icon">
+                            <span class="material-symbols-outlined">schedule</span>
+                        </div>
+                        <div class="info-text">
+                            <span class="info-label">Working Hours</span>
+                            <span class="info-value">10:00 AM – 08:00 PM</span>
+                            <span class="info-note">Open on weekends &amp; holidays</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="social-row">
+                    <a class="social-btn" href="https://www.instagram.com/aeronitk/" target="_blank" title="Instagram">
+                        <span class="material-symbols-outlined">photo_camera</span>
+                    </a>
+                    <a class="social-btn" href="https://www.linkedin.com/company/aero-nitk/" target="_blank" title="LinkedIn">
+                        <span class="material-symbols-outlined">work</span>
+                    </a>
+                    <a class="social-btn" href="https://www.youtube.com/@AeroNITK" target="_blank" title="YouTube">
+                        <span class="material-symbols-outlined">play_circle</span>
+                    </a>
+                    <a class="social-btn" href="https://aeronitk.in/" target="_blank" title="Website">
+                        <span class="material-symbols-outlined">public</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Form Panel -->
+            <div class="panel-right">
+                <form id="contact-form" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="fname">First Name</label>
+                            <input class="form-input" id="fname" type="text" placeholder="First-Name" required />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="lname">Last Name</label>
+                            <input class="form-input" id="lname" type="text" placeholder="Last-Name" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="mobile">Mobile No</label>
+                            <input class="form-input" id="mobile" type="tel" placeholder="+91 00000 00000" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email ID</label>
+                            <input class="form-input" id="email" type="email" placeholder="@example.com" required />
+                        </div>
+                        <div class="form-group full">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea class="form-textarea" id="message" placeholder="How can we help you?" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-footer">
+                        <button class="btn-send" type="submit">
+                            Send Message
+                            <span class="material-symbols-outlined">send</span>
+                        </button>
+                        <div id="toast" class="toast">
+                            <span class="material-symbols-outlined" style="font-size:1rem;">check_circle</span>
+                            Message sent! We'll get back to you shortly.
+                        </div>
+                        <p class="form-consent">
+                            By submitting this form, you agree to our
+                            <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a>.
+                        </p>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="footer-copy">
+                <img src="images/logo.png" alt="Logo" />
+                &copy; 2026 Aero-NITK. All rights reserved.
+            </span>
+            <ul class="footer-links">
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Terms</a></li>
+                <li><a href="#">Help</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="contactscript.js"></script>
+</body>
+
+</html>
